@@ -1,0 +1,104 @@
+[
+ {
+  "passed": true,
+  "error": "",
+  "task": "add",
+  "seconds": 0.3
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "causal_softmax",
+  "seconds": 0.2
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "col_l2_norm",
+  "seconds": 0.2
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "col_max",
+  "seconds": 0.1
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "col_sum",
+  "seconds": 0.1
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "cumsum",
+  "seconds": 0.1
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "layernorm",
+  "seconds": 0.1
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "linear_relu",
+  "seconds": 0.5
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "matmul",
+  "seconds": 0.6
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "matmul_tn",
+  "seconds": 0.4
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "rms_norm",
+  "seconds": 0.2
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "row_argmax",
+  "seconds": 0.2
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "row_sum",
+  "seconds": 0.0
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "scaled_relu",
+  "seconds": 0.1
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "softmax",
+  "seconds": 0.1
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "softmax_wide",
+  "seconds": 0.2
+ },
+ {
+  "passed": true,
+  "error": "",
+  "task": "swiglu",
+  "seconds": 0.5
+ }
+]

@@ -1,0 +1,9 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kernels pass strict-v2 and every planted bug is rejected
+        run: ./tools/test.sh -v
